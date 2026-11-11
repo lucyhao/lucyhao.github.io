@@ -166,6 +166,18 @@ body {
 
 .about-body p + p { margin-top: 18px; }
 
+.about-body p:has(+ .about-list) { margin-bottom: 8px; }
+
+.about-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.about-list li + li { margin-top: 10px; }
+
+.about-list + p { margin-top: 18px; }
+
 .skills-block { margin-top: 40px; }
 
 .skills-list {
