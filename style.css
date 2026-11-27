@@ -20,6 +20,7 @@
   /* project-brand accents, used only inside each project's own card */
   --allybaby:   #3A9EE0;
   --goouttoday: #00A86B;
+  --dashboard:  #E8590C;
 }
 
 html { scroll-behavior: smooth; }
@@ -250,6 +251,7 @@ body {
 
 .project-card--allybaby .project-name { color: var(--allybaby); }
 .project-card--goouttoday .project-name { color: var(--goouttoday); }
+.project-card--dashboard .project-name { color: var(--dashboard); }
 
 .project-tag {
   font-size: 0.82rem;
