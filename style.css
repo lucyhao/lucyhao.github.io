@@ -21,6 +21,8 @@
   --allybaby:   #3A9EE0;
   --goouttoday: #00A86B;
   --dashboard:  #E8590C;
+  --mooroar:    #D9480F;
+  --available:  #12A150;
 }
 
 html { scroll-behavior: smooth; }
@@ -252,6 +254,7 @@ body {
 .project-card--allybaby .project-name { color: var(--allybaby); }
 .project-card--goouttoday .project-name { color: var(--goouttoday); }
 .project-card--dashboard .project-name { color: var(--dashboard); }
+.project-card--mooroar .project-name { color: var(--mooroar); }
 
 .project-tag {
   font-size: 0.82rem;
@@ -440,4 +443,59 @@ body {
 
   .project-card { flex-direction: column; padding: 24px; }
   .project-top-row { flex-direction: column; align-items: flex-start; gap: 4px; }
+}
+
+/* ── Availability banner (About) ─────────────────────────── */
+.availability {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: var(--white);
+  border: 1.5px solid var(--border);
+  border-left: 4px solid var(--available);
+  border-radius: var(--radius);
+  padding: 14px 18px;
+  margin-bottom: 28px;
+  line-height: 1.5;
+}
+.availability strong { display: block; font-size: 0.98rem; }
+.availability span { font-size: 0.88rem; color: var(--muted); }
+.availability-dot {
+  flex: 0 0 auto;
+  width: 10px;
+  height: 10px;
+  margin-top: 7px;
+  border-radius: 50%;
+  background: var(--available);
+  box-shadow: 0 0 0 4px rgba(18,161,80,0.15);
+}
+
+/* ── Project tech highlights + folded story ──────────────── */
+.project-tech {
+  margin: 0 0 16px 18px;
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: var(--ink);
+}
+.project-tech li + li { margin-top: 4px; }
+
+.project-story-toggle { margin-bottom: 20px; }
+.project-story-toggle summary {
+  cursor: pointer;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+.project-story-toggle summary:hover { color: var(--accent); }
+.project-story-toggle .project-story { margin-bottom: 0; }
+
+.project-status {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--muted);
+  background: var(--bg);
+  border: 1.5px dashed var(--border);
+  padding: 7px 14px;
+  border-radius: 999px;
 }

@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hao Li</title>
-  <meta name="description" content="Hao Li — indie developer building AllyBaby and GoOutToday, two apps born out of everyday parenting problems." />
+  <title>Hao Li — Senior Front-End Engineer</title>
+  <meta name="description" content="Hao Li — Senior Front-End Engineer with 12+ years at Tencent, Sea (Garena) and Qihoo 360. Open to part-time and contract roles, Manchester (hybrid) or remote UK." />
   <link rel="stylesheet" href="style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -18,7 +18,7 @@
       <img class="avatar" src="images/photo.jpg" alt="Hao Li" />
       <h1 class="sidebar-name">Hao Li</h1>
       <p class="sidebar-tagline">
-       Front-End Developer building data-driven web applications and practical digital products.
+        Senior Front-End Engineer · 12+ years · React, TypeScript
       </p>
       <div class="social-links">
         <a class="social-icon" href="https://github.com/lucyhao" target="_blank" rel="noopener" aria-label="GitHub">
@@ -41,6 +41,13 @@
       <!-- About -->
       <section class="tab-panel tab-panel--active" id="tab-about" role="tabpanel">
         <div class="section-eyebrow">About</div>
+        <div class="availability">
+          <span class="availability-dot" aria-hidden="true"></span>
+          <div>
+            <strong>Open to part-time (3 days a week) and contract front-end roles</strong>
+            <span>Manchester (hybrid) or remote UK · Full right to work in the UK, no sponsorship needed</span>
+          </div>
+        </div>
         <div class="about-body">
           <p>Hi, I'm Li! 👋</p>
           <p>
@@ -49,37 +56,42 @@
             Qihoo 360, Tencent (QQ Map), and Sea Limited (Garena).
           </p>
           <p>
-            In 2024, I relocated to the UK. Balancing full-time parenthood with engineering inspired
-            me to adopt modern AI-assisted development workflows. Combining deep frontend expertise
-            with AI efficiency tools (Claude), I independently develop and launch products, combining strong front-end engineering skills with backend integration and AI-assisted development workflows using Claude Code.
+            Since moving to the UK in 2024, I've designed, built and shipped three iOS apps end to
+            end — product, front end, Supabase back end, native iOS integration and App Store
+            release. I own the architecture, the code and its review; AI tools such as Claude Code
+            speed up delivery.
           </p>
-          <p><strong>What I’ve been building recently:</strong></p>
+          <p><strong>What I've shipped recently:</strong></p>
           <ul class="about-list">
             <li>
-              🍼 <strong>AllyBaby</strong>: A data-driven iOS app for nursing families that
-              correlates maternal diet with infant allergy patterns. Built end-to-end with React 19,
-              Ionic, Supabase (PostgreSQL), and custom risk-scoring algorithms.
+              🍼 <strong>AllyBaby</strong>: an iOS app that correlates a nursing mother's diet with
+              her baby's allergy symptoms — React 19, Ionic, Supabase (PostgreSQL) and a custom
+              risk-scoring algorithm.
             </li>
             <li>
-              🚗 <strong>GoOutToday</strong>: A smart family outing recommender built for parents in
-              Northern England, matching weekend activities with daily weather and drive times.
+              🚗 <strong>GoOutToday</strong>: a family day-out recommender for North West England
+              that matches places to today's weather, drive time and kids' ages, with an automated
+              weekly pipeline for limited-time events.
+            </li>
+            <li>
+              🐮 <strong>Moo Roar Vroom</strong>: a tap-and-listen 3D app for toddlers built with
+              three.js, native Swift audio and StoreKit 2, in 8 languages.
             </li>
           </ul>
-          <p class="about-ps">
-            <em>P.S. If this engineering journey ever takes a pause, my solid backup plan is
-            returning to my hometown in Sichuan to sell crispy fried potatoes on the street. 🍟</em>
-          </p>
         </div>
 
         <div class="skills-block">
           <div class="section-eyebrow">Tech Stack</div>
           <ul class="skills-list">
             <li class="skill-tag">React</li>
-            <li class="skill-tag">Vue</li>
             <li class="skill-tag">TypeScript</li>
+            <li class="skill-tag">Vue</li>
             <li class="skill-tag">Node.js</li>
+            <li class="skill-tag">three.js / WebGL</li>
+            <li class="skill-tag">Recharts / data viz</li>
+            <li class="skill-tag">Accessibility (axe-core)</li>
             <li class="skill-tag">Tailwind CSS</li>
-            <li class="skill-tag">Webpack</li>
+            <li class="skill-tag">Vite / Webpack</li>
             <li class="skill-tag">Git</li>
           </ul>
         </div>
@@ -105,6 +117,13 @@
                 breast milk may be triggering a baby's reactions — the only allergy tracker built
                 specifically for nursing families.
               </p>
+              <ul class="project-tech">
+                <li>React 19 + Ionic, shipped to iOS with Capacitor</li>
+                <li>Supabase (PostgreSQL) back end with accounts and synced logs</li>
+                <li>Custom risk-scoring algorithm that links foods to symptom patterns</li>
+              </ul>
+              <details class="project-story-toggle">
+              <summary>Why I built it</summary>
               <div class="project-story">
                 When my daughter was three months old, she developed eczema — her face and knees
                 turning dry, red, and itchy, until it got bad enough to start weeping. I took her to
@@ -115,6 +134,7 @@
                 side by side, to help find the pattern. I like to think of it as a gift for my
                 daughter.
               </div>
+              </details>
               <div class="project-links">
                 <a class="btn-appstore" href="https://apps.apple.com/gb/app/allybaby-allergy-tracker/id6762079294" target="_blank" rel="noopener">
                   <svg class="btn-appstore-logo" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
@@ -138,6 +158,14 @@
                 kids' ages — free on iOS, currently covering Greater Manchester &amp; the North West
                 of England.
               </p>
+              <ul class="project-tech">
+                <li>Ionic React + Capacitor: geolocation, local-notification reminders, haptics</li>
+                <li>Supabase: PostgreSQL with row-level security, plus Edge Functions for MapKit tokens and account deletion</li>
+                <li>Weekly cron pipeline that scrapes trusted sources and uses the Claude API to extract structured, dated events</li>
+                <li>Admin stats page on usage events; Cypress end-to-end tests</li>
+              </ul>
+              <details class="project-story-toggle">
+              <summary>Why I built it</summary>
               <div class="project-story">
                 We also have an older son, and weekends always left us stuck on the same question:
                 where do we take him today? I'd scroll through Facebook groups and Xiaohongshu for
@@ -147,12 +175,38 @@
                 suggested somewhere we'd never been. The whole family went, and came back thinking,
                 "actually, that was pretty good." I like to think of it as a gift for my son.
               </div>
+              </details>
               <div class="project-links">
                 <a class="btn-appstore" href="https://apps.apple.com/us/app/goouttoday/id6811061756" target="_blank" rel="noopener">
                   <svg class="btn-appstore-logo" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
                   <span class="btn-appstore-text"><small>Download on the</small><strong>App Store</strong></span>
                 </a>
                 <a class="project-link project-link--outline" href="https://lucyhao.github.io/GoOutToday-website/" target="_blank" rel="noopener">Visit site →</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Moo Roar Vroom -->
+          <div class="project-card project-card--mooroar">
+            <img class="project-icon" src="images/moo-roar-icon.png" alt="Moo Roar Vroom app icon" />
+            <div class="project-body">
+              <div class="project-top-row">
+                <span class="project-name">Moo Roar Vroom</span>
+                <span class="project-tag">Tap-and-listen app for toddlers</span>
+              </div>
+              <p class="project-desc">
+                Eight illustrated scenes — farm, zoo, dinosaurs, vehicles and more — where toddlers tap
+                animals and vehicles to hear them, with little animations and spoken names. One scene is
+                free; the rest unlock with a single purchase. No ads, no tracking.
+              </p>
+              <ul class="project-tech">
+                <li>React + three.js (react-three-fiber) with on-demand rendering to save battery</li>
+                <li>Native Swift Capacitor plugins: low-latency audio, speech and haptics, with recovery from audio-session interruptions</li>
+                <li>StoreKit 2 non-consumable purchase behind a parental gate</li>
+                <li>Localised into 8 languages, including App Store listings and screenshots</li>
+              </ul>
+              <div class="project-links">
+                <span class="project-status">In App Store review</span>
               </div>
             </div>
           </div>
@@ -184,17 +238,20 @@
       <!-- Contact -->
       <section class="tab-panel" id="tab-contact" role="tabpanel" hidden>
         <div class="section-eyebrow">Contact</div>
-        <h2 class="section-title">Say hello</h2>
-        <p class="contact-intro">Questions, feedback, or just want to chat about what I'm building — my inbox is open.</p>
+        <h2 class="section-title">Let's work together</h2>
+        <p class="contact-intro">
+          I'm looking for a part-time (3 days a week) or contract front-end role, in Manchester
+          (hybrid) or remote in the UK. If your team could use an experienced React and TypeScript
+          engineer, I'd love to hear from you.
+        </p>
         <div class="contact-links">
           <a class="btn-email" href="mailto:lucyhao987@gmail.com">lucyhao987@gmail.com</a>
-          <a class="btn-kofi" href="https://ko-fi.com/hl580388" target="_blank" rel="noopener">☕ Support me on Ko-fi</a>
+          <a class="project-link project-link--outline" href="https://www.linkedin.com/in/li-hao-74581548/" target="_blank" rel="noopener">LinkedIn →</a>
         </div>
       </section>
 
       <footer class="footer">
         © 2026 Hao Li
-        <img class="visitor-badge" src="https://visitor-badge.laobi.icu/badge?page_id=lucyhao.github.io" alt="Visitor count" />
       </footer>
 
     </main>
